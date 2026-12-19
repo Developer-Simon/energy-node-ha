@@ -1,8 +1,8 @@
 name: Energy Node
-version: "0.12.6-pre.21"
+version: "0.12.7-pre.22"
 slug: energy_node
 description: Energiebilanz, Statistik und Automationen für Home Assistant
-url: https://github.com/Developer-Simon/energy-node
+url: https://developer-simon.github.io/energy-node/
 arch: [amd64, aarch64]
 image: ghcr.io/developer-simon/{arch}-energy-node
 stage: experimental
